@@ -1682,7 +1682,7 @@ if (document.readyState === 'loading') {
 { subcat: 'mezcal-sotol', tag: 'Sotol · Chihuahua', nombre: 'Sotol Hacienda', desc: 'Sotol chihuahuense · Perfil limpio y aromático con notas silvestres de dasylirion, hierbas secas y un final suave.', opciones: [{ label: 'Copa', precio: 55 }] },
         ];
 
-       const comidaMacloviosExcel = [
+    const comidaMacloviosExcel = [
     // ================= CORTES INDIVIDUALES =================
     { subcat: 'engorda', tag: 'Cortes', nombre: 'ARRACHERA', desc: 'Corte jugoso a la parrilla acompañado de guarniciones clásicas de la casa.', precio: 329 },
     { subcat: 'engorda', tag: 'Cortes', nombre: 'RIBEYE', desc: 'Corte premium marmoleado asado al término de tu elección con guarniciones.', precio: 369 },
@@ -1698,9 +1698,9 @@ if (document.readyState === 'loading') {
     { subcat: 'engorda', tag: 'Por Kilo', nombre: 'KILO SIRLOIN', desc: 'Un kilo de sirloin asado a la parrilla, perfecto para compartir, con tortillas y salsas.', precio: 699 },
 
     // ================= DESAYUNOS =================
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BAGUETTE DE POLLO', desc: 'Pan baguette artesanal relleno de pechuga de pollo a la plancha, queso y vegetales frescos.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BOWL DE AVENA', desc: 'Avena cocida cremosa servida con fruta fresca de temporada y un toque de canela.', precio: 99 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BOWL DE FRUTA', desc: 'Selección fresca de fruta de temporada picada.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BAGUETTE DE POLLO', desc: 'Pollo a la plancha con jamón, aguacate, lechuga y tomate, acompañado de papas fritas.', precio: 139 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BOWL DE AVENA', desc: 'Plato de avena, acompañado de plátano y arándanos.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BOWL DE FRUTA', desc: 'Piña, melón, papaya y plátano acompañado de granola y miel.', precio: 99 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BURRITO DE CHICHARRON PRENSADO', desc: 'Tortilla de harina recién hecha rellena de chicharrón prensado guisado en salsa.', precio: 89 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BURRITO DE CARNITAS', desc: 'Tortilla de harina suave rellena de jugosas carnitas de cerdo estilo tradicional.', precio: 89 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'BURRITO DE FRIJOLES CON QUESO', desc: 'Clásico burrito de harina con frijoles refritos caseros y queso fundido.', precio: 79 },
@@ -1709,29 +1709,29 @@ if (document.readyState === 'loading') {
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CAFE AMERICANO', desc: 'Taza de café recién colado de grano seleccionado.', precio: 45 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CAFE DE OLLA', desc: 'Café tradicional endulzado con piloncillo y aromatizado con canela.', precio: 45 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CHICHARRON SALSA MOLCAJETE', desc: 'Chicharrón guisado en salsa tatemada de molcajete, acompañado de frijoles y tortillas.', precio: 89 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CHILAQUILES MONTADOS', desc: 'Totopos bañados en salsa verde o roja con crema, queso, frijoles y huevos estrellados encima.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CHILAQUILES MONTADOS ESPECIALES', desc: 'Chilaquiles con salsa a elegir, crema, queso, frijoles, huevo montado y proteína extra.', precio: 149 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CHILAQUILES SENCILLOS', desc: 'Totopos crujientes bañados en salsa verde o roja, gratinados con queso, crema y frijoles.', precio: 119 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CHILAQUILES MONTADOS', desc: 'Salsa a escoger + 1 proteína a escoger: 2 huevos estrellados, arrachera, pollo o carnitas.', precio: 139 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CHILAQUILES MONTADOS ESPECIALES', desc: 'Salsa a escoger + 2 huevos estrellados + 1 proteína a escoger: arrachera, pollo o carnitas.', precio: 149 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CHILAQUILES SENCILLOS', desc: 'Salsa a escoger, acompañados de frijoles refritos y hash browns.', precio: 119 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CHOCOMILK', desc: 'Bebida fría y espumosa de leche con chocolate.', precio: 39 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CLUB KID SANDWICH', desc: 'Sándwich triple de jamón, queso y pollo con pan tostado, ideal para los peques.', precio: 99 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CONSOME DE BIRRIA', desc: 'Caldo caliente y concentrado de birria con carne deshebrada, cebolla, cilantro y tortillas.', precio: 149 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CREPA LECHERA', desc: 'Crepa dulce recién hecha bañada con leche condensada.', precio: 89 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CREPA MIXTS', desc: 'Crepa dulce rellena con combinación de untables y fruta de temporada.', precio: 110 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CREPA NUTELLA', desc: 'Crepa calientita rellena de crema de avellanas Nutella.', precio: 89 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'DESAYUNO AMERICANO', desc: 'Dos huevos al gusto acompañados de tocino crujiente, papa hash brown y pan tostado.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'DESAYUNO CHIHUAHUA', desc: 'Huevos al gusto acompañados de carne seca o machaca, frijoles refritos y tortillas de harina.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'DESAYUNO EMPRESARIO', desc: 'Desayuno completo con huevos al gusto, proteína a elegir, chilaquiles y frijoles.', precio: 139 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CLUB KID SANDWICH', desc: 'Con pollo, jamón y queso.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CONSOME DE BIRRIA', desc: 'Calientito y tradicional.', precio: 149 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CREPA LECHERA', desc: 'Acompañadas de fresa y leche condensada.', precio: 89 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CREPA MIXTS', desc: 'Acompañadas de fresa, plátanos, Nutella y lechera.', precio: 110 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'CREPA NUTELLA', desc: 'Acompañadas de plátano y Nutella.', precio: 89 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'DESAYUNO AMERICANO', desc: '2 huevos estrellados, 2 hot cakes, 2 tiras de tocino, acompañados de hash browns y salchicha de puerco.', precio: 139 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'DESAYUNO CHIHUAHUA', desc: 'Machaca con huevo, acompañado de frijoles refritos y rajas.', precio: 139 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'DESAYUNO EMPRESARIO', desc: '2 huevos estrellados o revueltos acompañados de chicharrón en salsa verde, rajas, 2 rebanadas de jamón y frijoles refritos.', precio: 139 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'DESAYUNO GRINGO', desc: 'Huevos al gusto servidos con hot cakes esponjosos, tocino y salchicha.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'EGG SANDWICH', desc: 'Sándwich en pan tostado con huevo revuelto o estrellado, jamón y queso fundido.', precio: 119 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'EGG SANDWICH', desc: 'Huevos estrellados con jamón, aguacate, lechuga y tomate, acompañado de papas fritas.', precio: 119 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HASH BWRONS', desc: 'Orden de papa rallada dorada y crujiente.', precio: 25 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HOT CAKES CLASICOS', desc: 'Orden de tres hot cakes esponjosos servidos con mantequilla y miel de maple.', precio: 99 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HOT CAKES MACLOVIOS', desc: 'Hot cakes especiales de la casa decorados con fruta fresca, crema batida y toppings dulces.', precio: 129 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HOT CAKES OSITO FELIZ', desc: 'Hot cake con divertida presentación de osito, acompañado de fruta y miel.', precio: 99 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS A LA MACHA', desc: 'Huevos estrellados o revueltos bañados en salsa macha de chiles secos y semillas, con frijoles.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS AL GUSTO', desc: 'Dos huevos preparados a tu elección (revueltos, estrellados o con jamón/tocino) y frijoles.', precio: 129 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HOT CAKES CLASICOS', desc: '2 piezas de hot cakes, mantequilla y miel.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HOT CAKES MACLOVIOS', desc: '2 piezas de hot cakes acompañados de fruta, mantequilla y miel.', precio: 129 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HOT CAKES OSITO FELIZ', desc: 'Hot cakes carita de oso acompañado de plátano y Nutella.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS A LA MACHA', desc: '3 huevos estrellados, montados en pan tostado bañados en crema macha, acompañados con ensalada fresca.', precio: 139 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS AL GUSTO', desc: '2 huevos estrellados o revueltos (chorizo, jamón, nopales o tocino), acompañados de frijoles refritos y una guarnición a escoger: chilaquiles, rajas o chicharrón en salsa verde.', precio: 129 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS BENEDICTO', desc: 'Huevos pochados sobre pan tostado y jamón canadiense, bañados en salsa holandesa.', precio: 155 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS DIVORCIADOS', desc: 'Dos huevos estrellados sobre tortilla, bañados uno en salsa verde y otro en salsa roja, con frijoles.', precio: 129 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS RANCHEROS', desc: 'Dos huevos estrellados sobre tortilla frita bañados en salsa ranchera casera con frijoles.', precio: 129 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS DIVORCIADOS', desc: '2 huevos estrellados, salsa a escoger, acompañados de hash browns.', precio: 129 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'HUEVOS RANCHEROS', desc: '2 huevos estrellados montados en tortilla frita con jamón, bañados en salsa ranchera, acompañados de frijoles refritos y hash browns.', precio: 129 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'JAMON EXTRA', desc: 'Porción adicional de jamón a la plancha.', precio: 15 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'JUGO DE NARANJA', desc: 'Vaso de jugo de naranja 100% natural recién exprimido.', precio: 45 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'JUGO VERDE', desc: 'Jugo fresco y nutritivo preparado con naranja, nopal, apio, piña y perejil.', precio: 45 },
@@ -1739,11 +1739,11 @@ if (document.readyState === 'loading') {
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'LICUADO DE PLATANO', desc: 'Licuado natural de plátano con leche y un toque de canela.', precio: 45 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'MIMOSA', desc: 'Copa refrescante de vino espumoso frío con jugo de naranja natural.', precio: 79 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'MONTADOS ESPECIALES', desc: 'Huevos estrellados montados sobre tortilla con guiso especial de la casa, queso y frijoles.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'OMELET CLASICO', desc: 'Omelette esponjoso relleno de jamón y queso fundido, acompañado de frijoles y pan.', precio: 129 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'OMELET COSTRA DE QUESO', desc: 'Omelette envuelto en una crujiente costra de queso dorado, relleno al gusto con guarnición.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'OMELET FIT', desc: 'Omelette ligero de claras de huevo relleno de espinacas, champiñones y panela.', precio: 139 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'ORDEN DE TACOS BARBACOA , BIRRIA Y MIXTOS', desc: 'Orden de tacos en tortilla suave con barbacoa, birria o combinados, con salsa y verdura.', precio: 99 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'PAN FRANCES', desc: 'Rebanadas de pan brioche doradas en mantequilla y canela, servidas con fruta y miel.', precio: 129 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'OMELET CLASICO', desc: '3 huevos con queso, relleno a escoger (tomate, cebolla, champiñones o espinacas), acompañado con hash browns.', precio: 129 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'OMELET COSTRA DE QUESO', desc: '2 huevos estrellados con aguacate y tomate, envueltos en una costra de queso, acompañados de frijoles refritos y hash browns.', precio: 139 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'OMELET FIT', desc: '4 claras de huevo con queso, relleno a escoger (tomate, cebolla, champiñones o espinacas).', precio: 139 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'ORDEN DE TACOS BARBACOA , BIRRIA Y MIXTOS', desc: 'Barbacoa, birria y mixto.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'PAN FRANCES', desc: '2 piezas grandes de pan acompañados de mermelada, fresas, blue Berry y crema batida.', precio: 129 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'PAN TOSTADO', desc: 'Orden de rebanadas de pan dorado con mantequilla.', precio: 20 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'PIEZA DE HOT CAKES', desc: 'Un hot cake individual recién hecho con mantequilla y miel.', precio: 45 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'PIEZA DE HUEVO', desc: 'Un huevo adicional preparado al gusto.', precio: 20 },
@@ -1751,27 +1751,27 @@ if (document.readyState === 'loading') {
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'PLATO POZOLE', desc: 'Pozole rojo tradicional con maíz pozolero y carne de cerdo, acompañado de lechuga, rábano y tostadas.', precio: 109 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'PORCION RAJAS', desc: 'Guarnición de rajas de chile poblano cremosas.', precio: 39 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'SALCHICHA DE PUERCO', desc: 'Porción de salchicha tipo desayuno dorada a la plancha.', precio: 39 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'SALCHIPULPOS', desc: 'Divertidas salchichas cortadas en forma de pulpo doradas, acompañadas de papas fritas.', precio: 99 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'SANDWICH DE QUESO', desc: 'Pan dorado a la plancha con abundante queso fundido.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'SALCHIPULPOS', desc: '2 huevos revueltos con salchicha en forma de pulpo, acompañado de hash browns, pan tostado y cátsup.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'SANDWICH DE QUESO', desc: 'Relleno de queso gratinado acompañado de papas a la francesa.', precio: 99 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'SIRLON A LA MEXICANA', desc: 'Trozos de sirloin salteados con tomate, cebolla y chile jalapeño, acompañados de frijoles.', precio: 99 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TEE', desc: 'Taza de té caliente de sabores a elegir.', precio: 45 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TOCINO EXTRA', desc: 'Orden adicional de tiras de tocino crujiente.', precio: 15 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TORTA MIXTA', desc: 'Telera dorada rellena con combinación de carnes de la casa, aguacate y salsa.', precio: 99 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TORTA DE BARBACOA', desc: 'Pan telera calientito relleno de barbacoa suave de res, cilantro y cebolla.', precio: 99 },
-    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TORTA DE BIRRIA', desc: 'Torta rellena de jugosa birria de res bañada en un toque de su consomé.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TORTA MIXTA', desc: 'Barbacoa, birria y mixto.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TORTA DE BARBACOA', desc: 'Barbacoa, birria y mixto.', precio: 99 },
+    { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TORTA DE BIRRIA', desc: 'Barbacoa, birria y mixto.', precio: 99 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'TORTA MACLOVIOS (BARBACOA Y TRIPITAS)', desc: 'La especialidad de la casa: telera rellena de barbacoa suave y tripitas doradas al gusto.', precio: 109 },
     { subcat: 'desayunos', tag: 'Desayunos', nombre: 'VASO DE LECHE', desc: 'Vaso de leche entera fría o caliente.', precio: 29 },
            // ================= ENSALADAS =================
-    { subcat: 'ensaladas', tag: 'Ensaladas', nombre: 'ENSALADA CESAR', desc: 'Lechuga orejona fresca, crutones dorados, queso parmesano y aderezo César clásico.', precio: 99 },
-    { subcat: 'ensaladas', tag: 'Ensaladas', nombre: 'ENSALADA PLACERA', desc: 'Mezcla fresca de lechugas, aguacate, queso panela, tomate, pepino y aderezo ligero.', precio: 119 },
-    { subcat: 'ensaladas', tag: 'Ensaladas', nombre: 'ENSALADA VERDE', desc: 'Selección fresca de hojas verdes, pepino, aguacate y vegetales de temporada.', precio: 139 },
+    { subcat: 'ensaladas', tag: 'Ensaladas', nombre: 'ENSALADA CESAR', desc: 'Lechuga orejona, crotones y aderezo.', precio: 99 },
+    { subcat: 'ensaladas', tag: 'Ensaladas', nombre: 'ENSALADA PLACERA', desc: 'Nopales asados a la mexicana con queso fresco y tostaditas de maíz.', precio: 119 },
+    { subcat: 'ensaladas', tag: 'Ensaladas', nombre: 'ENSALADA VERDE', desc: 'Espinaca, manzana verde, alcachofas, aguacate, cilantro, tocino y queso de cabra; vinagreta de la casa con garbanzo crujiente.', precio: 139 },
             // ================= EXTRAS =================
     { subcat: 'extras', tag: 'Extras', nombre: '2 QUESADILLAS HARINA', desc: 'Par de quesadillas recién hechas en tortilla de harina con queso fundido.', precio: 60 },
     { subcat: 'extras', tag: 'Extras', nombre: '2 QUESADILLAS MAIZ', desc: 'Par de quesadillas doradas en tortilla de maíz con queso fundido.', precio: 60 },
     { subcat: 'extras', tag: 'Extras', nombre: 'AGUACATE', desc: 'Porción adicional de aguacate fresco rebanado.', precio: 30 },
-    { subcat: 'extras', tag: 'Extras', nombre: 'ARRACHERA EXTRA', desc: 'Porción adicional de carne de arrachera asada a la parrilla.', precio: 70 },
+    { subcat: 'extras', tag: 'Extras', nombre: 'ARRACHERA EXTRA', desc: 'Agrega arrachera por $70 o camarón por $70.', precio: 70 },
     { subcat: 'extras', tag: 'Extras', nombre: 'BANDERITA CHAMOY', desc: 'Banderilla dulce y picosita con chamoy para acompañar tus bebidas.', precio: 10 },
-    { subcat: 'extras', tag: 'Extras', nombre: 'CAMARON EXTRA', desc: 'Porción adicional de camarones sazonados a la plancha.', precio: 60 },
+    { subcat: 'extras', tag: 'Extras', nombre: 'CAMARON EXTRA', desc: 'Agrega arrachera por $70 o camarón por $70.', precio: 60 },
     { subcat: 'extras', tag: 'Extras', nombre: 'CHICHARRONES', desc: 'Orden de chicharrón crujiente ideal para botana o acompañar.', precio: 60 },
     { subcat: 'extras', tag: 'Extras', nombre: 'DESCORCHE', desc: 'Servicio de descorche por botella.', precio: 350 },
     { subcat: 'extras', tag: 'Extras', nombre: 'EXTRA DE CARNE DE HAMBURGUESA', desc: 'Carne adicional jugosa a la parrilla para tu hamburguesa.', precio: 70 },
@@ -1786,9 +1786,9 @@ if (document.readyState === 'loading') {
     { subcat: 'extras', tag: 'Extras', nombre: 'TORTILLAS MAIZ', desc: 'Orden de tortillas de maíz recién calentadas.', precio: 20 },
     { subcat: 'extras', tag: 'Extras', nombre: 'TOTOPOS', desc: 'Canasta de totopos de maíz recién fritos y crujientes.', precio: 29 },
            // ================= MARISCOS =================
-    { subcat: 'Mariscos', tag: 'Mariscos', nombre: 'CEVICHE', desc: 'Ceviche fresco curtido al limón con pico de gallo, pepino y aguacate, acompañado de tostadas.', precio: 149 },
-    { subcat: 'Mariscos', tag: 'Mariscos', nombre: 'TOSTADA DE CAMARON', desc: 'Tostada crujiente montada con camarón cocido sazonado, verdura fresca, aguacate y salsas.', precio: 149 },
-    { subcat: 'Mariscos', tag: 'Mariscos', nombre: 'TOSTADA FRESCA DE ATUN', desc: 'Tostada de medallón de atún fresco marinado en salsas negras, coronada con aguacate y ajonjolí.', precio: 149 },
+    { subcat: 'Mariscos', tag: 'Mariscos', nombre: 'CEVICHE', desc: 'Camarón y pulpo ahogado, pepino, chile serrano, cebolla morada y aguacate.', precio: 149 },
+    { subcat: 'Mariscos', tag: 'Mariscos', nombre: 'TOSTADA DE CAMARON', desc: 'Camarón fresco preparado con la receta especial de Maclovio\'s.', precio: 149 },
+    { subcat: 'Mariscos', tag: 'Mariscos', nombre: 'TOSTADA FRESCA DE ATUN', desc: 'Atún fresco en salsa negra picosita, sobre tostada de maíz con aguacate y cilantro.', precio: 149 },
            // ================= NIÑOS =================
     { subcat: 'ninos', tag: 'Niños', nombre: 'HAMBURGUESA JUNIOR', desc: 'Hamburguesa clásica tamaño infantil con carne a la parrilla y queso americano, acompañada de papas fritas.', precio: 109 },
     { subcat: 'ninos', tag: 'Niños', nombre: 'NUGGETS DE POLLO', desc: 'Orden de crujientes nuggets de pechuga de pollo acompañados de papas a la francesa.', precio: 109 },
@@ -1796,8 +1796,8 @@ if (document.readyState === 'loading') {
     { subcat: 'ninos', tag: 'Niños', nombre: 'TAQUITOS DE SIRLOIN', desc: 'Orden de taquitos suaves rellenos de jugoso sirloin a la parrilla, ideales para los peques.', precio: 109 },
 
             // ================= PA' LA CRUDA =================
-    { subcat: 'cruda', tag: "Pa la Cruda", nombre: 'CONSOME TAPATIO DE BORREGO', desc: 'Caldo caliente y concentrado de borrego con garbanzo, arroz, cebolla, cilantro y tortillas.', precio: 149 },
-    { subcat: 'cruda', tag: "Pa la Cruda", nombre: 'MENUDO ESTILO MACLOVIOS', desc: 'Tradicional menudo rojo bien caliente servido con cebolla, orégano, chile de árbol, limón y tortillas.', precio: 109 },
+    { subcat: 'cruda', tag: "Pa la Cruda", nombre: 'CONSOME TAPATIO DE BORREGO', desc: 'Calientito y tradicional.', precio: 149 },
+    { subcat: 'cruda', tag: "Pa la Cruda", nombre: 'MENUDO ESTILO MACLOVIOS', desc: 'Menudo al estilo de la casa.', precio: 109 },
 
            // ================= POSTRES =================
     { subcat: 'postres', tag: 'Postres', nombre: 'BOLA DE NIEVE', desc: 'Porción generosa de helado cremoso de sabor a elegir.', precio: 89 },
@@ -1806,67 +1806,68 @@ if (document.readyState === 'loading') {
     { subcat: 'postres', tag: 'Postres', nombre: 'NIEVE', desc: 'Bola sencilla de nieve fresca del sabor disponible.', precio: 30 },
     { subcat: 'postres', tag: 'Postres', nombre: 'PASTEL CHICO', desc: 'Pastel tamaño chico de la casa para celebrar.', precio: 100 },
     { subcat: 'postres', tag: 'Postres', nombre: 'PASTEL GRANDE', desc: 'Pastel tamaño grande para compartir en mesa.', precio: 150 },
-    { subcat: 'postres', tag: 'Postres', nombre: 'VARIEDAD DE PASTELES', desc: 'Rebanada de pastel del día a elegir de nuestra vitrina.', precio: 89 },
+    { subcat: 'postres', tag: 'Postres', nombre: 'VARIEDAD DE PASTELES', desc: 'Pregunta por el pastel del día.', precio: 89 },
 // ================= RICAS BOTANAS =================
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'BOTANA SIERREÑA', desc: 'Selección regional estilo sierra con carne seca, queso asadero, guacamole y totopos.', precio: 129 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'BOTANERO', desc: 'Papas caseras, carne seca, cacahuates y camaron seco acompañado de tus salsas favoritas.', precio: 139 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'BOTANA SIERREÑA', desc: 'Frijoles puercos y machaca de res con pico de gallo y tortillas', precio: 129 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'BOTANERO', desc: 'Camarón seco, carne seca, papas y cacahuates con petróleo y salsas.', precio: 139 },
     { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'CARNE SECA', desc: 'Porción de carne seca tradicional sazonada con limón y salsa.', precio: 65 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'CARNITAS DE ATUN', desc: 'Trozos de atún sellados y crujientes estilo carnitas, montados sobre guacamole con salsas negras.', precio: 179 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'CARNITAS DE RIBEYE', desc: 'Cubos jugosos de ribeye dorados al grill, acompañados de guacamole, cebolla asada y tortillas.', precio: 199 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'ELOTE', desc: 'Elote preparado caliente con mantequilla, queso rallado, crema y chile en polvo.', precio: 99 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'CARNITAS DE ATUN', desc: 'Cubitos fritos con bandera de chile, tomate y cebolla, guacamole y tortillas.', precio: 179 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'CARNITAS DE RIBEYE', desc: 'Cubitos fritos con bandera de chile, tomate y cebolla, guacamole y tortillas.', precio: 199 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'ELOTE', desc: 'Rico elote dulce.', precio: 99 },
     { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'FRIJOLES CHARROS', desc: 'Cazuela caliente de frijoles caldosos preparados con tocino, chorizo, salchicha y pico de gallo.', precio: 79 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'GUACAMOLE CON CHICHARRON', desc: 'Guacamole fresco preparado al momento coronado con chicharrón crujiente y totopos.', precio: 125 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'NACHOS', desc: 'Totopos crujientes bañados en queso amarillo fundido, frijoles refritos y chiles jalapeños.', precio: 109 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'NACHOS MACLOVIOS', desc: 'Nachos especiales de la casa cargados con carne asada, queso fundido, frijoles, guacamole y crema.', precio: 149 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'GUACAMOLE CON CHICHARRON', desc: 'Sabroso guacamole con peyitas de chicharrón.', precio: 125 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'NACHOS', desc: 'Totopos, queso amarillo, frijoles puercos y queso cotija.', precio: 109 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'NACHOS MACLOVIOS', desc: 'Totopos, queso amarillo y fresco, pico de gallo, aguacate, sirloin, frijoles puercos y crema', precio: 149 },
     { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'PAPA EN GAJOS', desc: 'Orden de papas en gajo sazonadas y doradas, acompañadas de aderezo.', precio: 65 },
     { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'PAPAS CASERAS CON CARNE', desc: 'Papas fritas estilo casero coronadas con carne asada jugosa y queso fundido.', precio: 75 },
     { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'PAPAS CASERAS', desc: 'Orden de papas fritas corte casero bien doraditas y sazonadas.', precio: 55 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESADILLAS DE MARLIN', desc: 'Orden de quesadillas doradas rellenas de marlín guisado con queso fundido y aderezo.', precio: 119 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESO CHIHUAHUA FUNDIDO CHORIZO', desc: 'Cazuela de queso Chihuahua gratinado al horno con chorizo dorado y tortillas de harina.', precio: 119 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESO CHIHUAHUA FUNDIDO SIRLON', desc: 'Queso Chihuahua fundido coronado con trocitos de sirloin asado y tortillas calientes.', precio: 129 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESO CHIHUAHUA FUNDIDO NATURAL', desc: 'Cazuela tradicional de queso Chihuahua derretido al punto, acompañado de tortillas de harina.', precio: 99 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESO CHIHUAHUA FUNDIDO SILVESTRE', desc: 'Queso Chihuahua fundido con mezcla salteada de champiñones, rajas y especias.', precio: 119 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'TAQUIZA MACLOVIOS', desc: 'Gran orden para compartir con variedad de carnes asadas, guarniciones, salsas y tortillas.', precio: 389 },
-    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'TUETANOS DE PIÑA', desc: 'Tuétanos asados a la parrilla acompañados de piña asada, cebolla caramelizada y tortillas.', precio: 269 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESADILLAS DE MARLIN', desc: 'Marlín con pico de gallo y queso gratinado.', precio: 119 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESO CHIHUAHUA FUNDIDO CHORIZO', desc: 'Natural $99 • Silvestre o Chorizo $119 • Sirloin $129.', precio: 119 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESO CHIHUAHUA FUNDIDO SIRLON', desc: 'Natural $99 • Silvestre o Chorizo $119 • Sirloin $129.', precio: 129 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESO CHIHUAHUA FUNDIDO NATURAL', desc: 'Natural $99 • Silvestre o Chorizo $119 • Sirloin $129.', precio: 99 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'QUESO CHIHUAHUA FUNDIDO SILVESTRE', desc: 'Natural $99 • Silvestre o Chorizo $119 • Sirloin $129.', precio: 119 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'TAQUIZA MACLOVIOS', desc: '4 de c/u: frijoles puercos, carnitas, sirloin y pastor; con cebolla, salsas y toreado.', precio: 389 },
+    { subcat: 'botanas', tag: 'Ricas Botanas', nombre: 'TUETANOS DE PIÑA', desc: 'Tuétanos asados con jugoso sirloin, salsa tropical de piña y tortillas.', precio: 269 },
 // --- TAQUERÍA ---
-{ subcat: 'taqueria', nombre: 'GRINGA', precio: 119, desc: 'Tortilla de harina rellena de carne al pastor y queso fundido a la plancha.' },
+{ subcat: 'taqueria', nombre: 'GRINGA', precio: 119, desc: 'Carne al pastor con queso y toque Maclovio\'s.' },
 { subcat: 'taqueria', nombre: 'HUESO TUÉTANO', precio: 59, desc: 'Hueso de res asado a las brasas con tuétano jugoso y sazonado.' },
-{ subcat: 'taqueria', nombre: 'TACO DE TUÉTANO', precio: 99, desc: 'Generosa porción de tuétano asado servido directo en taco. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO MONGOL', precio: 49, desc: 'Carne salteada al wok con salsa oriental y toque agridulce. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'QUESIBIRRIA', precio: 129, desc: 'Tortilla dorada con queso fundido y birria de res jugosa, acompañada de su consomé.' },
-{ subcat: 'taqueria', nombre: 'TACO AL PASTOR', precio: 49, desc: 'Carne de cerdo adobada al trompo con piña, cilantro y cebolla. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO ARRACHERA ASADA', precio: 49, desc: 'Corte suave de arrachera asada al carbón en su punto. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE BARBACOA', precio: 49, desc: 'Carne de res cocida lentamente hasta quedar suave y jugosa. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE BIRRIA', precio: 49, desc: 'Tradicional birria de res sazonada con chiles y especias. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE CAMARÓN', precio: 49, desc: 'Camarones salteados y sazonados a la plancha. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE CARNITAS', precio: 49, desc: 'Carne de cerdo confitada al estilo tradicional, suave por dentro y doradita por fuera. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE CHICHARRÓN PRENSADO', precio: 49, desc: 'Chicharrón prensado guisado en salsa especial de la casa. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE CHINCHULÍN', precio: 49, desc: 'Tripita de res doradita y crujiente asada a la plancha. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE CHORIZO', precio: 49, desc: 'Chorizo artesanal dorado al comal con toque especiado. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE PULPO A LA REGIA', precio: 49, desc: 'Pulpo zarandeado y sellado a las brasas al estilo regio. (En doble tortilla).' },
+{ subcat: 'taqueria', nombre: 'TACO DE TUÉTANO', precio: 99, desc: 'Asado al carbón, sabroso sirloin con tuétano.' },
+{ subcat: 'taqueria', nombre: 'TACO MONGOL', precio: 49, desc: 'Marlín ahumado con queso gratinado y pulpo frito.' },
+{ subcat: 'taqueria', nombre: 'QUESIBIRRIA', precio: 129, desc: 'Birria barbacoa de la casa con mucho queso.' },
+{ subcat: 'taqueria', nombre: 'TACO AL PASTOR', precio: 49, desc: 'Carne de puerco adobada con piña, cebolla y cilantro.' },
+{ subcat: 'taqueria', nombre: 'TACO ARRACHERA ASADA', precio: 49, desc: 'Con aguacate y queso.' },
+{ subcat: 'taqueria', nombre: 'TACO DE BARBACOA', precio: 49, desc: 'Estilo Jalisco, con cilantro, cebolla, salsa y limón.' },
+{ subcat: 'taqueria', nombre: 'TACO DE BIRRIA', precio: 49, desc: 'Estilo Jalisco, con cilantro, cebolla, salsa y limón.' },
+{ subcat: 'taqueria', nombre: 'TACO DE CAMARÓN', precio: 49, desc: 'Camarón grande con carne seca a la mexicana, tocino, queso y mayonesa de chipotle.' },
+{ subcat: 'taqueria', nombre: 'TACO DE CARNITAS', precio: 49, desc: 'Tradicionales michoacanas con cebolla y cilantro.' },
+{ subcat: 'taqueria', nombre: 'TACO DE CHICHARRÓN PRENSADO', precio: 49, desc: 'En salsa de guajillo con cebolla y cilantro.' },
+{ subcat: 'taqueria', nombre: 'TACO DE CHINCHULÍN', precio: 49, desc: 'Tripa de res mixta, cebolla y cilantro.' },
+{ subcat: 'taqueria', nombre: 'TACO DE CHORIZO', precio: 49, desc: 'Guisado en su punto con rebanaditas de aguacate.' },
+{ subcat: 'taqueria', nombre: 'TACO DE PULPO A LA REGIA', precio: 49, desc: 'Pulpo guisado con cebolla y chiles morrones.' },
 { subcat: 'taqueria', nombre: 'TACO DE FRIJOLES', precio: 25, desc: 'Frijoles refritos sazonados de la casa. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE HUITLACOCHE', precio: 49, desc: 'Huitlacoche guisado con epazote, cebolla y un toque de ajo. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE LENGUA', precio: 49, desc: 'Lengua de res cocida al vapor, extremadamente suave y jugosa. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE MACHITOS', precio: 49, desc: 'Machitos doraditos al carbón con sazón tradicional norteño. (En doble tortilla).' },
-{ subcat: 'taqueria', nombre: 'TACO DE SIRLOIN', precio: 49, desc: 'Trozos jugosos de sirloin asados al carbón. (En doble tortilla).' },
+{ subcat: 'taqueria', nombre: 'TACO DE HUITLACOCHE', precio: 49, desc: 'Quesadilla de huitlacoche con champiñón, picadito y jugoso sirloin.' },
+{ subcat: 'taqueria', nombre: 'TACO DE LENGUA', precio: 49, desc: 'Lengua de res con cilantro y cebolla.' },
+{ subcat: 'taqueria', nombre: 'TACO DE MACHITOS', precio: 49, desc: 'Tradicionales, bien doraditos, con cebolla y cilantro.' },
+{ subcat: 'taqueria', nombre: 'TACO DE SIRLOIN', precio: 49, desc: 'Costra de queso con rico sirloin asado.' },
            // --- TORTAS Y BURGUERS ---
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURGUER LA PERRONA', precio: 159, desc: 'Jugosa carne de res a la parrilla con queso fundido, tocino crujiente y aderezo especial de la casa.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURRITO PANCHO VENZOR', precio: 149, desc: 'Tortilla de harina grande rellena de carne sazonada, queso fundido, frijoles y guarnición.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURROTE DE SIRLOIN', precio: 149, desc: 'Tortilla de harina gigante rellena de jugoso sirloin asado al carbón, queso gratinado y frijoles.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURROTE MIXTO', precio: 149, desc: 'Combinación especial de carnes asadas, queso fundido y frijoles envueltos en tortilla de harina gigante.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURROTE PASTOR', precio: 149, desc: 'Tortilla de harina gigante rellena de carne al pastor, piña asada, queso fundido y frijoles.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'CHAMPIÑÓN BURGER', precio: 159, desc: 'Carne de res a la parrilla coronada con champiñones salteados y queso suizo derretido.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'GUACAMOLE TEX MEX', precio: 159, desc: 'Hamburguesa de res al carbón con guacamole fresco, queso amarillo, tocino y toque tex-mex.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'HAMBURGUESA DON NACHO', precio: 169, desc: 'Especialidad de la casa con doble sabor norteño, carne asada, queso gratinado y totopos crujientes.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'HAWAIANA BURGER', precio: 159, desc: 'Carne de res a la parrilla con rebanada de piña asada, jamón, queso fundido y salsa especial.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'LA TRIPONA BURGER', precio: 159, desc: 'Hamburguesa robusta de res al carbón con tripita dorada, queso fundido, cebolla y salsa de la casa.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'MACLOVIOS BURGUER', precio: 149, desc: 'Nuestra hamburguesa clásica de res a la parrilla con queso americano, vegetales frescos y aderezo Maclovio’s.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'MAR Y TIERRA BURGER', precio: 179, desc: 'Jugosa carne de res al carbón coronada con camarones salteados, queso gratinado y aderezo cremoso.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'POLLO TEX MEX', precio: 169, desc: 'Pechuga de pollo crujiente o a la parrilla bañada en estilo tex-mex con queso fundido, guacamole y tocino.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'TORTA JOSELITO', precio: 169, desc: 'Telera doradita rellena de carnes especiales de la casa, queso fundido, aguacate y aderezo.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'TORTA LOS TRES PECADOS', precio: 169, desc: 'Combinación irresistible de tres carnes, queso gratinado, aguacate y cebolla asada en pan artesanal.' },
-{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'TORTA TAPATÍA', precio: 169, desc: 'Torta tradicional rellena de carnitas o carne adobada, frijoles, aguacate y salsa.' }
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURGUER LA PERRONA', precio: 159, desc: 'Carne de res, arrachera, salchicha asada, asadero gratinado, aguacate y mayonesa chipotle.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURRITO PANCHO VENZOR', precio: 149, desc: 'Sirloin, papas a la francesa sazonadas, toreado picado, repollo, tomate, mayonesa y queso amarillo' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURROTE DE SIRLOIN', precio: 149, desc: 'Dorado y partido en dos, en tortillas de harina grande. Sirloin, pastor o mixto; repollo, cilantro, cebolla, tomate y guacamole. Montado con queso gratinado.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURROTE MIXTO', precio: 149, desc: 'Dorado y partido en dos, en tortillas de harina grande. Sirloin, pastor o mixto; repollo, cilantro, cebolla, tomate y guacamole. Montado con queso gratinado.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'BURROTE PASTOR', precio: 149, desc: 'Dorado y partido en dos, en tortillas de harina grande. Sirloin, pastor o mixto; repollo, cilantro, cebolla, tomate y guacamole. Montado con queso gratinado.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'CHAMPIÑÓN BURGER', precio: 159, desc: 'Carne de res, cebolla, champiñones, mix de quesos y tocino.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'GUACAMOLE TEX MEX', precio: 159, desc: 'Carne de res, costra de queso, guacamole, cebolla y chilaca asada.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'HAMBURGUESA DON NACHO', precio: 169, desc: 'Sirloin curtido, bañado en queso amarillo p/nacho y tocino dorado.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'HAWAIANA BURGER', precio: 159, desc: 'Carne de res, quesos, piña, chile toreado, jamón y cereza.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'LA TRIPONA BURGER', precio: 159, desc: 'Carne de res, asadero, queso amarillo, tripa asada, cebolla caramelizada y mayonesa chipotle.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'MACLOVIOS BURGUER', precio: 149, desc: 'Carne de res, tocino con asadero y queso amarillo.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'MAR Y TIERRA BURGER', precio: 179, desc: 'Carne de res con camarón, tocino y asadero.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'POLLO TEX MEX', precio: 169, desc: '165 g de pollo, queso amarillo y asadero, tocino, aguacate, lechuga y tomate. Opción Buffalo o BBQ.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'TORTA JOSELITO', precio: 169, desc: 'Sirloin asado, frijoles, aguacate y queso asadero.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'TORTA LOS TRES PECADOS', precio: 169, desc: 'Carnitas doradas, jamón de pierna y tocino con aguacate y asadero.' },
+{ subcat: 'tortas', tag: 'Tortas y Burgers', nombre: 'TORTA TAPATÍA', precio: 169, desc: 'Torta de maciza de puerco, bañada en salsa de guajillo; chiles y zanahorias en escabeche.' }
 ];
+
 
 
 
@@ -3567,8 +3568,8 @@ function formatearHoraPedido(isoString) {
         sincronizarTermometroTrinken(subcat);
         sincronizarBannersNfl();
 
-        const menuTop = document.getElementById('contenedor-productos');
-        if (menuTop) menuTop.scrollIntoView({ behavior: 'smooth', block: 'start' });
+       const menuTop = document.getElementById('contenedor-productos');
+window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
     }
 
 
@@ -3614,7 +3615,7 @@ function formatearHoraPedido(isoString) {
         sincronizarBannersNfl();
 
         const menuTop = document.getElementById('contenedor-productos');
-        if (menuTop) menuTop.scrollIntoView({ behavior: 'smooth', block: 'start' });
+window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
     }
 
     function sincronizarTermometroTrinken(subcatActual = '') {
@@ -3701,6 +3702,13 @@ function formatearHoraPedido(isoString) {
         window.scrollTo({ top: posicionScrollCategorias, behavior: 'instant' });
     }
 
+    requestAnimationFrame(() => {
+    window.scrollTo({
+        top: posicionScrollCategorias || 0,
+        left: 0,
+        behavior: 'instant'
+    });
+});
     db.collection("reservaciones").onSnapshot((snapshot) => {
         let nuevasReservas = [];
         let esPrimerCarga = baseDatosReservas.length === 0;
@@ -4488,12 +4496,20 @@ const pestanaWa = window.open('', '_blank');
     console.error("Error al sincronizar pedidos en Firestore:", error);
 });
 
-    function renderizarPedidosAdmin() {
+   function escaparHtml(valor) {
+    return String(valor ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+function renderizarPedidosAdmin() {
     const cajaPedidos = document.getElementById('contenedor-pedidos-admin');
     const contenedor = document.getElementById('vista-pedidos-admin');
     const badge = document.getElementById('badge-pedidos-admin');
     const filtroEstado = document.getElementById('filtro-estado-pedido')?.value || 'TODOS';
-   
 
     const sesionActiva = typeof empleadoActivo !== 'undefined' && Boolean(empleadoActivo);
     const portalActivo = String(restauranteactual || '').trim().toUpperCase();
@@ -4526,51 +4542,57 @@ const pestanaWa = window.open('', '_blank');
     filtrados.sort((a, b) => String(b.creadoEn || '').localeCompare(String(a.creadoEn || '')));
 
     if (filtrados.length === 0) {
-        contenedor.innerHTML = `<p class="text-stone-500 text-center py-8 text-xs md:text-sm">No hay pedidos de ${portalActivo} para mostrar.</p>`;
+        contenedor.innerHTML = `<p class="text-stone-500 text-center py-8 text-xs md:text-sm">No hay pedidos de ${escaparHtml(portalActivo)} para mostrar.</p>`;
         return;
     }
 
-    contenedor.innerHTML = filtrados.map(p => {
-        const esEntregado = (p.estado || 'Pendiente') === 'Entregado';
-        const listaItems = Array.isArray(p.items)
-            ? p.items.map(i => `<li class="text-xs text-stone-300">• ${i.nombre} — <span class="text-amber-400">$${Number(i.precio || 0).toFixed(2)}</span></li>`).join('')
-            : '';
-            const horaLlegada = formatearHoraPedido(p.creadoEn);
-    const horaEntrega = p.entregadoEn ? formatearHoraPedido(p.entregadoEn) : null;
-
     const LIMITE_DEMORA_MIN = 25;
-const inicioMs = p.creadoEn ? new Date(p.creadoEn).getTime() : NaN;
-const finMs = p.entregadoEn ? new Date(p.entregadoEn).getTime() : Date.now();
-const minutosTranscurridos = (!isNaN(inicioMs) && !isNaN(finMs))
-    ? Math.max(0, Math.floor((finMs - inicioMs) / 60000))
-    : null;
-const estaDemorado = !esEntregado && minutosTranscurridos !== null && minutosTranscurridos >= LIMITE_DEMORA_MIN;
 
+    contenedor.innerHTML = filtrados.map(p => {
+        const idSeguro = escaparHtml(p.id || '');
+        const folioSeguro = escaparHtml(p.folio || String(p.id || 'SIN-ID').slice(0, 6));
+        const esEntregado = (p.estado || 'Pendiente') === 'Entregado';
+
+        const listaItems = Array.isArray(p.items)
+            ? p.items.map(i =>
+                `<li class="text-xs text-stone-300">• ${escaparHtml(i.nombre)} — <span class="text-amber-400">$${Number(i.precio || 0).toFixed(2)}</span></li>`
+            ).join('')
+            : '';
+
+        const horaLlegada = formatearHoraPedido(p.creadoEn);
+        const horaEntrega = p.entregadoEn ? formatearHoraPedido(p.entregadoEn) : null;
+
+        const inicioMs = p.creadoEn ? new Date(p.creadoEn).getTime() : NaN;
+        const finMs = p.entregadoEn ? new Date(p.entregadoEn).getTime() : Date.now();
+        const minutosTranscurridos = (!isNaN(inicioMs) && !isNaN(finMs))
+            ? Math.max(0, Math.floor((finMs - inicioMs) / 60000))
+            : null;
+        const estaDemorado = !esEntregado && minutosTranscurridos !== null && minutosTranscurridos >= LIMITE_DEMORA_MIN;
 
         return `
             <div class="bg-stone-950 border ${esEntregado ? 'border-emerald-700/50' : 'border-stone-800'} p-4 rounded-2xl space-y-3">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                     <div class="flex items-center flex-wrap gap-2">
-                        <span class="bg-amber-500 text-stone-950 text-[10px] font-extrabold px-2.5 py-0.5 rounded uppercase">${portalActivo}</span>
-                        <span class="bg-stone-800 text-stone-200 text-[10px] font-bold px-2.5 py-0.5 rounded">${p.folio || p.id.slice(0, 6)}</span>
+                        <span class="bg-amber-500 text-stone-950 text-[10px] font-extrabold px-2.5 py-0.5 rounded uppercase">${escaparHtml(portalActivo)}</span>
+                        <span class="bg-stone-800 text-stone-200 text-[10px] font-bold px-2.5 py-0.5 rounded">${folioSeguro}</span>
                         <span class="${esEntregado ? 'bg-emerald-600 text-stone-950' : 'bg-amber-500/20 text-amber-400 border border-amber-500/30'} text-[10px] font-extrabold px-2.5 py-0.5 rounded uppercase">
                             ${esEntregado ? 'ENTREGADO' : 'PENDIENTE'}
                         </span>
-                        ${esEntregado && p.numeroTicket ? `<span class="bg-emerald-950 text-emerald-300 border border-emerald-600/40 text-[11px] font-bold px-2.5 py-0.5 rounded">Ticket: #${p.numeroTicket}</span>` : ''}
+                        ${esEntregado && p.numeroTicket ? `<span class="bg-emerald-950 text-emerald-300 border border-emerald-600/40 text-[11px] font-bold px-2.5 py-0.5 rounded">Ticket: #${escaparHtml(p.numeroTicket)}</span>` : ''}
                     </div>
                     <span class="text-amber-400 font-extrabold text-sm">$${Number(p.total || 0).toFixed(2)} MXN</span>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs text-stone-300">
-                    <div><strong class="text-white">Cliente:</strong> ${p.cliente || 'Sin nombre'}</div>
-                    <div><strong class="text-white">Entrega / Dir:</strong> ${p.direccion || '-'}</div>
+                    <div><strong class="text-white">Cliente:</strong> ${escaparHtml(p.cliente || 'Sin nombre')}</div>
+                    <div><strong class="text-white">Entrega / Dir:</strong> ${escaparHtml(p.direccion || '-')}</div>
                 </div>
-               <div class="text-[11px] text-stone-400">
-              Hora pedido: <strong class="text-amber-400">${horaLlegada}</strong>
-              ${horaEntrega ? ` • Entregado: <strong class="text-emerald-400">${horaEntrega}</strong>` : ''}
-              ${minutosTranscurridos !== null ? ` • <strong class="${estaDemorado ? 'text-red-400' : 'text-stone-300'}">${minutosTranscurridos} min${estaDemorado ? ' (DEMORADO)' : ''}</strong>` : ''}
-            </div>
 
+                <div class="text-[11px] text-stone-400">
+                    Hora pedido: <strong class="text-amber-400">${escaparHtml(horaLlegada)}</strong>
+                    ${horaEntrega ? ` • Entregado: <strong class="text-emerald-400">${escaparHtml(horaEntrega)}</strong>` : ''}
+                    ${minutosTranscurridos !== null ? ` • <strong class="${estaDemorado ? 'text-red-400' : 'text-stone-300'}">${minutosTranscurridos} min${estaDemorado ? ' (DEMORADO)' : ''}</strong>` : ''}
+                </div>
 
                 <ul class="bg-stone-900/80 border border-stone-800/80 rounded-xl p-3 space-y-1">
                     ${listaItems || '<li class="text-xs text-stone-500">Sin detalle de productos</li>'}
@@ -4579,15 +4601,15 @@ const estaDemorado = !esEntregado && minutosTranscurridos !== null && minutosTra
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-1">
                     <div class="text-[11px] text-stone-400">
                         ${esEntregado
-                            ? `Entregado por <strong class="text-emerald-400">${p.entregadoPor || 'Admin'}</strong> • Ticket <strong class="text-white">#${p.numeroTicket || '-'}</strong>`
+                            ? `Entregado por <strong class="text-emerald-400">${escaparHtml(p.entregadoPor || 'Admin')}</strong> • Ticket <strong class="text-white">#${escaparHtml(p.numeroTicket || '-')}</strong>`
                             : 'Aún no marcado como entregado'}
                     </div>
                     ${!esEntregado ? `
-                        <button onclick="abrirModalEntregaPedido('${p.id}')" class="touch-scale bg-emerald-600 hover:bg-emerald-500 text-stone-950 font-bold px-4 py-2 rounded-xl text-xs transition cursor-pointer shadow-md">
+                        <button onclick="abrirModalEntregaPedido('${idSeguro}')" class="touch-scale bg-emerald-600 hover:bg-emerald-500 text-stone-950 font-bold px-4 py-2 rounded-xl text-xs transition cursor-pointer shadow-md">
                             Marcar Entregado y Asignar Ticket
                         </button>
                     ` : `
-                        <button onclick="abrirModalEntregaPedido('${p.id}')" class="touch-scale bg-stone-800 hover:bg-stone-700 text-stone-200 font-semibold px-3 py-1.5 rounded-xl text-xs transition cursor-pointer">
+                        <button onclick="abrirModalEntregaPedido('${idSeguro}')" class="touch-scale bg-stone-800 hover:bg-stone-700 text-stone-200 font-semibold px-3 py-1.5 rounded-xl text-xs transition cursor-pointer">
                             Editar Ticket
                         </button>
                     `}
@@ -4596,7 +4618,36 @@ const estaDemorado = !esEntregado && minutosTranscurridos !== null && minutosTra
         `;
     }).join('');
 }
+let scrollPrevioMenu = 0;
 
+function entrarACategoria(selectorInicioCategoria = '#menu-principal') {
+    // Guarda dónde estaba el usuario en el menú antes de entrar a la categoría
+    scrollPrevioMenu = window.scrollY || window.pageYOffset || 0;
+
+    requestAnimationFrame(() => {
+        const destino = selectorInicioCategoria
+            ? document.querySelector(selectorInicioCategoria)
+            : null;
+
+        if (destino) {
+            destino.scrollIntoView({ behavior: 'instant', block: 'start' });
+        } else {
+            window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        }
+    });
+}
+
+function regresarAlMenu() {
+    const posicionObjetivo = scrollPrevioMenu;
+
+    requestAnimationFrame(() => {
+        window.scrollTo({
+            top: posicionObjetivo,
+            left: 0,
+            behavior: 'instant'
+        });
+    });
+}
         function abrirModalEntregaPedido(pedidoId) {
             const pedido = baseDatosPedidos.find(p => p.id === pedidoId);
             if (!pedido) return;
