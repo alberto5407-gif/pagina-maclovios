@@ -183,9 +183,13 @@
                     <button type="button" onclick="cambiarVistaTab('menu')" id="btn-tab-menu-desk" class="touch-scale bg-amber-500 text-stone-950 px-4 py-2 rounded-xl font-bold text-sm transition flex items-center space-x-2 cursor-pointer shadow-md">
                         <i class="fa-solid fa-book-open"></i><span>Menú</span>
                     </button>
-                    <button type="button" onclick="cambiarVistaTab('pedidos')" id="btn-tab-pedidos-desk" class="touch-scale bg-stone-800 hover:bg-stone-700 text-stone-300 px-4 py-2 rounded-xl font-semibold text-sm transition flex items-center space-x-2 relative cursor-pointer">
-                        <i class="fa-solid fa-cart-shopping"></i><span>Pedidos</span>
-                        <span id="contador-carrito-desk" class="absolute -top-1.5 -right-1.5 bg-rose-600 text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold border-2 border-stone-900 shadow-md">0</span>
+                    <!-- RESPALDO BOTÓN PEDIDOS ESCRITORIO
+<button type="button" onclick="cambiarVistaTab('pedidos')" id="btn-tab-pedidos-desk" class="touch-scale bg-stone-800 hover:bg-stone-700 text-stone-300 px-4 py-2 rounded-xl font-semibold text-sm transition flex items-center space-x-2 relative cursor-pointer">
+    <i class="fa-solid fa-cart-shopping"></i><span>Pedidos</span>
+    <span id="contador-carrito-desk" class="absolute -top-1.5 -right-1.5 bg-rose-600 text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold border-2 border-stone-900">0</span>
+</button>
+-->
+
                     </button>
                     <button type="button" onclick="toggleSeccion('reservas')" id="btn-tab-reservas-desk" class="touch-scale bg-stone-800 hover:bg-stone-700 text-amber-400 border border-stone-700 px-4 py-2 rounded-xl font-bold transition flex items-center space-x-2 text-sm cursor-pointer">
                         <i class="fa-solid fa-map-location-dot"></i><span>Mapa y Reservas</span>
@@ -202,10 +206,14 @@
                 <i class="fa-solid fa-book-open text-lg mb-1"></i>
                 <span class="text-[10px] font-bold">Menú</span>
             </button>
-            <button type="button" onclick="cambiarVistaTab('pedidos')" id="mob-nav-pedidos" class="touch-scale flex flex-col items-center justify-center w-16 py-1 text-stone-400 hover:text-white transition relative cursor-pointer">
-                <i class="fa-solid fa-cart-shopping text-lg mb-1"></i>
-                <span class="text-[10px] font-semibold">Pedidos</span>
-                <span id="contador-carrito-mob" class="absolute top-0 right-2 bg-rose-600 text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold border border-stone-900">0</span>
+            <!-- RESPALDO BOTÓN PEDIDOS MÓVIL
+<button type="button" onclick="cambiarVistaTab('pedidos')" id="mob-nav-pedidos" class="touch-scale flex flex-col items-center justify-center w-16 py-1 text-stone-400 hover:text-white transition relative cursor-pointer">
+    <i class="fa-solid fa-cart-shopping text-lg"></i>
+    <span class="text-[10px] font-medium mt-0.5">Pedidos</span>
+    <span id="contador-carrito-mob" class="absolute top-0 right-2 bg-rose-600 text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+</button>
+-->
+
             </button>
             <button type="button" onclick="toggleSeccion('reservas')" id="mob-nav-reservas" class="touch-scale flex flex-col items-center justify-center w-16 py-1 text-stone-400 hover:text-white transition cursor-pointer">
                 <i class="fa-solid fa-calendar-days text-lg mb-1"></i>
@@ -428,7 +436,7 @@
 
                         <div onclick="abrirSubCategoria('engorda')" class="touch-scale group relative bg-stone-900 rounded-3xl overflow-hidden border border-stone-800 hover:border-amber-500 transition-all duration-300 shadow-xl cursor-pointer h-60 md:h-72 flex flex-col justify-end">
                             <div class="absolute inset-0">
-                                <img src="https://i.ibb.co/7dmGZJLq/Gemini-Generated-Image-lxk9vnlxk9vnlxk9-1.jpg" alt="Carne de Res de Engorda" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                                <img src="https://i.ibb.co/nqzwgc1j/Gemini-Generated-Image-9.jpg" alt="Carne de Res de Engorda" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
                                 <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/60 to-transparent"></div>
                             </div>
                             <div class="relative p-5 md:p-6 z-10">
@@ -2862,7 +2870,7 @@ const CATEGORIAS_TRINKEN_DATA = [
     { nombre: "HAMBURGUESAS", subcat: "hamburguesas", desc: "Hamburguesas artesanales jugosas al carbón.", img: "https://i.ibb.co/N2TgjP9J/Gemini-Generated-Image-mike5pmike5pmike-8.jpg" },
     { nombre: "BOTANERO", subcat: "botanero", desc: "Entradas y botanas ideales para compartir al centro.", img: "https://i.ibb.co/WpndNrvJ/Gemini-Generated-Image-mike5pmike5pmike-3.jpg" },
     { nombre: "TACOS", subcat: "tacos", desc: "Tacos al grill con tortillas recién hechas y salsas.", img: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=600&q=80" },
-    { nombre: "CORTES", subcat: "cortes", desc: "Cortes selectos al grill al término de tu elección.", img: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" },
+    { nombre: "CORTES", subcat: "cortes", desc: "Cortes selectos al grill al término de tu elección.", img: "https://i.ibb.co/S49SQ6zj/Gemini-Generated-Image-10.jpg" },
     { nombre: "SANDWICHES", subcat: "sandwiches", desc: "Sándwiches calientes y club sándwich de la casa.", img: "https://i.ibb.co/23fL4wPW/Gemini-Generated-Image-mike5pmike5pmike-7.jpg" },
     { nombre: "ENSALADAS", subcat: "ensaladas", desc: "Opciones frescas y ligeras preparadas al momento.", img: "https://i.ibb.co/R4C42Cvc/Gemini-Generated-Image-mike5pmike5pmike-6.jpg" },
     { nombre: "MENU DE NIÑOS", subcat: "menu de niños", desc: "Platillos especiales pensados para los más pequeños.", img: "https://i.ibb.co/HDSX2D52/Gemini-Generated-Image-mike5pmike5pmike-4.jpg" },
@@ -2880,7 +2888,7 @@ const PROMOCIONES_ITEMS = [
     etiqueta: "Lunes",
     precio: 199,
     precioTexto: "$199",
-    desc: "Clásico bien servido (2 x $199).",
+    desc: "Clásico bien servido .",
     img: "https://i.ibb.co/23fL4wPW/Gemini-Generated-Image-mike5pmike5pmike-7.jpg"
   },
   {
@@ -2891,7 +2899,7 @@ const PROMOCIONES_ITEMS = [
     etiqueta: "Martes",
     precio: 199,
     precioTexto: "$199",
-    desc: "Crujientes y con tu salsa favorita (2 x $199).",
+    desc: "Crujientes y con tu salsa favorita",
     img: "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80"
   },
   {
@@ -2913,7 +2921,7 @@ const PROMOCIONES_ITEMS = [
     etiqueta: "Jueves",
     precio: 199,
     precioTexto: "$199",
-    desc: "Con todo el sabor búfalo (2 x $199).",
+    desc: "Con todo el sabor búfalo ",
     img: "https://i.ibb.co/N2TgjP9J/Gemini-Generated-Image-mike5pmike5pmike-8.jpg"
   },
   {
@@ -2924,7 +2932,7 @@ const PROMOCIONES_ITEMS = [
     etiqueta: "Viernes",
     precio: 199,
     precioTexto: "$199",
-    desc: "Estilo Baja bien reportados (2 x $199).",
+    desc: "Estilo Baja bien reportados",
     img: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=600&q=80"
   },
 
@@ -3000,27 +3008,28 @@ function crearCardPromocion(item) {
         ? `<span class="text-amber-400 font-extrabold text-base">$${item.precio}</span>`
         : `<span class="text-emerald-400 font-bold text-xs uppercase">Promo Especial</span>`;
 
-    const botonHtml = item.precio > 0
-        ? `<button type="button" onclick="agregarAlCarrito('${item.nombre.replace(/'/g, "\\'")}', ${item.precio})" class="touch-scale bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-xs px-3.5 py-2 rounded-xl transition flex items-center gap-1.5 cursor-pointer shadow">
-               <i class="fa-solid fa-plus"></i> Agregar
-           </button>`
-        : `<span class="text-[11px] text-stone-400 italic">Válido en sucursal</span>`;
+    const botonHtml = diaTexto
+        ? `<span class="bg-white text-stone-950 font-extrabold text-xs px-3 py-1.5 rounded-xl uppercase tracking-wide shadow shrink-0">${diaTexto}</span>`
+        : '';
+
+
+
 
     div.innerHTML = `
         <div class="relative h-44 overflow-hidden bg-stone-950">
             <img src="${item.img}" alt="${item.nombre}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent"></div>
-            <div class="absolute top-3 left-3">${badgeDia}</div>
+                    
+
         </div>
-        <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
-            <div>
+                <div class="p-4 flex-1 flex flex-col justify-start">
+            <div class="flex items-start justify-between gap-2">
                 <h4 class="text-white font-extrabold text-base leading-snug">${item.nombre}</h4>
-                <p class="text-stone-400 text-xs mt-1">${item.desc || ''}</p>
-            </div>
-            <div class="pt-2 border-t border-stone-800 flex items-center justify-between">
-                ${precioHtml}
                 ${botonHtml}
             </div>
+            <p class="text-stone-400 text-xs mt-1">${item.desc || ''}</p>
+        </div>
+
         </div>
     `;
     return div;
@@ -3874,8 +3883,14 @@ if (esMaclovios && esTaqueria && contenedorProductos) {
         contenedorProductos.appendChild(contenedorPromos);
     }
 
-    if (String(subcat).toLowerCase() === 'promociones') {
-        document.querySelectorAll('.producto-card').forEach(card => card.classList.add('hidden'));
+       if (String(subcat).toLowerCase() === 'promociones') {
+        document.querySelectorAll('.producto-card').forEach(card => {
+            card.classList.add('hidden');
+            card.style.display = 'none';
+        });
+
+        sincronizarTermometroTrinken('');
+        sincronizarBannersNfl();
 
         if (contenedorPromos) {
             contenedorPromos.classList.remove('hidden');
@@ -3890,6 +3905,7 @@ if (esMaclovios && esTaqueria && contenedorProductos) {
     } else if (contenedorPromos) {
         contenedorPromos.classList.add('hidden');
     }
+
 
     document.querySelectorAll('.producto-card').forEach(card => {
         const esSoloTrinken = card.getAttribute('data-solo-trinken') === 'true';
