@@ -357,31 +357,7 @@
                         </div>
                     </div>
 
-                    <!-- BANNER NFL MACLOVIOS -->
-                    <div id="banner-nfl-maclovios" class="w-full my-4 rounded-3xl overflow-hidden relative border border-amber-500/50 bg-stone-900 shadow-2xl min-h-[210px] flex items-end">
-                        <img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?auto=format&fit=crop&w=1200&q=80" alt="NFL" class="absolute inset-0 w-full h-full object-cover opacity-60">
-                        <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/75 to-stone-950/25"></div>
-                        <div class="relative z-10 w-full p-5 md:p-7 flex flex-col md:flex-row md:items-end justify-between gap-4">
-                            <div class="flex items-start sm:items-center gap-3.5">
-                                <div class="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-amber-500/20 border border-amber-500/40 backdrop-blur-sm flex items-center justify-center text-amber-400 text-2xl shrink-0">
-                                    <i class="fa-solid fa-football"></i>
-                                </div>
-                                <div>
-                                    <div class="flex items-center gap-2 flex-wrap">
-                                        <span class="bg-amber-500 text-stone-950 text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider">NFL Prime Time</span>
-                                        <span class="text-amber-400 text-[11px] font-bold uppercase tracking-widest">Sunday · Monday · Thursday Night</span>
-                                    </div>
-                                    <h4 class="text-white font-extrabold text-lg md:text-2xl leading-tight mt-1">Especial Partidos NFL en Vivo</h4>
-                                    <p class="text-white text-xs md:text-sm font-normal mt-0.5">Disfruta cada jugada en Maclovios con nuestra promo de barra</p>
-                                </div>
-                            </div>
-                            <div class="flex flex-wrap items-center gap-2.5">
-                                <span class="bg-stone-950/90 backdrop-blur-md border border-amber-500/50 text-white text-xs md:text-sm font-normal px-4 py-2 rounded-xl shadow-lg">
-                                    🍺 2 Caguamas <span class="text-white">x 140</span>
-                                </span>
-                            </div>
-                        </div>
-                    </div>
+                   
 
                     <!-- CATEGORÍAS DE COMIDA -->
                     <!-- BANNER / TARJETA DESTACADA DE PROMOCIONES -->
@@ -3362,17 +3338,13 @@ function aplicarVisibilidadPorRestaurante(nombre) {
 
     const esTrinkenActivo = String(nombre || '').toUpperCase().includes('TRINKEN');
     const bannerTrinken = document.getElementById('banner-nfl-trinken');
-    const bannerMaclovios = document.getElementById('banner-nfl-maclovios');
+
 
     if (bannerTrinken) {
         bannerTrinken.classList.toggle('hidden', !esTrinkenActivo);
         bannerTrinken.style.display = esTrinkenActivo ? 'flex' : 'none';
     }
-    if (bannerMaclovios) {
-        bannerMaclovios.classList.toggle('hidden', esTrinkenActivo);
-        bannerMaclovios.style.display = !esTrinkenActivo ? 'flex' : 'none';
-    }
-
+  
     const filtrarGrid = (gridId) => {
         const grid = document.getElementById(gridId);
         if (!grid) return;
@@ -3454,15 +3426,7 @@ function actualizarCarruselPromociones(restaurante) {
                 <p class="text-stone-300 text-[10px]">Tradicionales de la casa</p>
             </div>
         </div>
-        <div class="w-72 h-56 rounded-xl overflow-hidden relative border border-amber-500/60 shrink-0 group">
-            <img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?auto=format&fit=crop&w=600&q=80" alt="NFL Prime Time" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-            <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/40 to-transparent"></div>
-            <div class="absolute bottom-2.5 left-3 right-3">
-                <span class="bg-amber-500 text-stone-950 text-[9px] font-extrabold px-2 py-0.5 rounded-full uppercase">NFL Prime Time · Dom · Lun · Jue</span>
-                <h4 class="text-white font-extrabold text-sm leading-tight mt-1">Sunday · Monday · Thursday Night</h4>
-                <p class="text-stone-300 text-[10px]">Promoción especial durante partidos en vivo</p>
-            </div>
-        </div>
+        
     `;
 
     const promosTrinken = `
@@ -3998,15 +3962,12 @@ function sincronizarBannersNfl() {
 
     if (viendoProductos) {
         const bannerTrinken = document.getElementById('banner-nfl-trinken');
-        const bannerMaclovios = document.getElementById('banner-nfl-maclovios');
+      
         if (bannerTrinken) {
             bannerTrinken.classList.add('hidden');
             bannerTrinken.style.display = 'none';
         }
-        if (bannerMaclovios) {
-            bannerMaclovios.classList.add('hidden');
-            bannerMaclovios.style.display = 'none';
-        }
+      
         return;
     }
 
@@ -5088,18 +5049,14 @@ function actualizarBannersNfl(nombre) {
     const viendoProductos = Boolean(contProd && !contProd.classList.contains('hidden'));
 
     const bannerTrinken = document.getElementById('banner-nfl-trinken');
-    const bannerMaclovios = document.getElementById('banner-nfl-maclovios');
+ 
 
     if (bannerTrinken) {
         const mostrarTrinken = esTrinken && !viendoProductos;
         bannerTrinken.classList.toggle('hidden', !mostrarTrinken);
         bannerTrinken.style.display = mostrarTrinken ? 'flex' : 'none';
     }
-    if (bannerMaclovios) {
-        const mostrarMaclovios = !esTrinken && !viendoProductos;
-        bannerMaclovios.classList.toggle('hidden', !mostrarMaclovios);
-        bannerMaclovios.style.display = mostrarMaclovios ? 'flex' : 'none';
-    }
+
 }
 
 function actualizarBannerPromociones(nombre) {
